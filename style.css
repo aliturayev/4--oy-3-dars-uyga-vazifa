@@ -1,0 +1,174 @@
+*{
+    padding: 0;
+   margin: 0;
+   box-sizing: border-box;
+   font-family: Arial, Helvetica, sans-serif;
+}
+
+.clock{
+    width: 700px;
+    height: 700px;
+    border: 25px solid rgb(53, 52, 52);
+    border-radius: 50%;
+    margin: 200px auto;
+
+    position: relative;
+}
+
+.clock_thing{
+    width: 30px;
+    height: 30px;
+    background-color: dodgerblue;
+    border-radius: 50%;
+   position: absolute;
+   top: 310px;
+   left: 310px;
+}
+
+.hour{
+    font-size: 40px;
+    font-weight: bold;
+    color: dodgerblue;
+    position: absolute;
+}
+.hour1{
+    top: 50px;
+    right: 150px;
+}
+.hour2{
+    top: 160px;
+    right: 50px;
+}
+
+.hour3{
+    top: 300px;
+    right: 15px;
+}
+.hour4{
+    top: 450px;
+    right: 60px;
+}
+.hour5{
+    top: 550px;
+    right: 150px;
+}
+.hour6{
+    top: 600px;
+    right:295px;
+}
+.hour7{
+    top: 560px;
+    right:470px;
+}
+.hour8{
+    top: 460px;
+    right:570px;
+}
+.hour9{
+    top: 305px;
+    right:620px;
+}
+.hour10{
+    top: 170px;
+    right:570px;
+}
+.hour11{
+    top: 50px;
+    right:460px;
+}
+.hour12{
+    top: 5px;
+    right:300px;
+}
+.logo{
+    font-size: 30px;
+    font-weight: bold;
+    color: dodgerblue;
+    position: absolute;
+    top: 150px;
+    left: 200px;
+}
+.minut_strilkalari{
+    width: 500px;
+    height: 500px;
+ 
+    position: absolute;
+    top: 80px;
+    left: 70px;
+    border-radius: 50%;
+}
+.minut_strilkasi{
+    position: relative;
+}
+.minut_strilkasi .strilka_hour{
+    width: 10px;
+    height: 250px;
+    background-color: red;
+    position: absolute;
+    left: 250px;
+}
+.minut_strilkasi .arrow{
+    font-size:50px;
+    color: red;
+    font-weight: bold;
+    transform: rotate(180deg);
+    position: absolute;
+    left: 238px;
+    top: -22px;
+  
+}
+
+.soat_strilkalari{
+    width: 400px;
+    height: 400px;
+ 
+    position: absolute;
+    top: 120px;
+    left: 110px;
+    border-radius: 50%;
+}
+.soat_strilkasi{
+    position: relative;
+}
+.soat_strilkasi .strilka_hour{
+    width: 8px;
+    height: 180px;
+    background-color:black;
+    position: absolute;
+    left: 211px;
+    top: 30px;
+   
+}
+.soat_strilkasi .arrow{
+    font-size:40px;
+    color: black;
+    font-weight: bold;
+    transform: rotate(180deg);
+    position: absolute;
+    left: 201px;
+   top: 15px;
+}
+.second_strilkalari{
+    width: 400px;
+    height: 400px;
+ 
+    position: absolute;
+    top: 120px;
+    left: 110px;
+    border-radius: 50%;
+}
+.second_strilkasi{
+    position: relative;
+}
+.second_strilkasi .strilka_hour{
+    width: 4px;
+    height:300px;
+   background-color:green ;
+    position: absolute;
+    left: 212px;
+  
+    transform-origin: bottom center;
+    transform: rotate(0deg);
+    top: -100px;
+    
+}
